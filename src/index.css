@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Bruce";
+    src: url('fonts/BruceForeverRegular-X3jd2.ttf');
+}
+
+@keyframes BackGroundChange {
+    0% {
+        background-image: url('/images/958507.jpg');
+    }
+
+    20% {
+        background-image: url("/images/1232098.jpg");
+    }
+
+    40% {
+        background-image: url("/images/652700.png");
+    }
+
+    60% {
+        background-image: url("/images/1232098.jpg");
+    }
+
+    80% {
+        background-image: url("/images/1216458.jpg");
+    }
+
+    100% {
+        background-image: url('/images/958507.jpg');
+    }
+
+}
+
+#page-header {
+    background-size: cover;
+    animation: BackGroundChange 15s linear 0s infinite;
+}
+
+* {
+    font-family: 'Bruce';
+    transition: 0.4s    ;
+    /* border: 1px dashed red; */
+}
